@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name - Software Engineer Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* General Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    scroll-behavior: smooth; /* Smooth scrolling for anchor links */
+    padding-top: 56px; /* Adjust for fixed navbar height */
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+}
+
+section {
+    padding: 60px 0;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+.nav-link {
+    font-weight: 500;
+    text-transform: uppercase;
+    margin-left: 15px;
+}
+
+/* Hero Section */
+#hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://via.placeholder.com/1500x800/28a745/ffffff?text=Background+Image') center center / cover no-repeat;
+    /* Replace with a professional background image or pattern */
+    min-height: 100vh; /* Ensure it takes full viewport height */
+}
+
+#hero h1 {
+    font-size: 4.5rem;
+    margin-bottom: 20px;
+}
+
+#hero .lead {
+    font-size: 1.5rem;
+}
+
+/* About Section */
+#about p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+/* Skills Section */
+#skills .list-group-item {
+    border: none;
+    padding: 10px 15px;
+    font-size: 1.1rem;
+}
+
+/* Projects Section */
+#projects .card {
+    border: none;
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+#projects .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+#projects .card-title {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+#projects .card-text {
+    color: #666;
+}
+
+.badge {
+    font-size: 0.9em;
+    padding: 0.5em 0.8em;
+}
+
+/* Contact Section */
+#contact .form-label {
+    font-weight: 500;
+}
+
+/* Footer */
+footer {
+    padding: 20px 0;
+    background-color: #222;
+}
+
+footer .fab, footer .fas {
+    color: white;
+    transition: color 0.3s ease;
+}
+
+footer .fab:hover, footer .fas:hover {
+    color: #0d6efd; /* Bootstrap primary color */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    #hero h1 {
+        font-size: 3rem;
+    }
+    #hero .lead {
+        font-size: 1.2rem;
+    }
+}
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#hero">ABDULLAHI</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="hero" class="d-flex align-items-center justify-content-center text-center text-white bg-primary vh-100">
+        <div class="container">
+            <h1 class="display-2">Hi, I'm ABDULLAHI</h1>
+            <p class="lead">A passionate Software Engineer specialized in Web Development, Backend Systems.</p>
+            <a href="#projects" class="btn btn-light btn-lg mt-3">View My Work</a>
+        </div>
+    </header>
+
+    <section id="about" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">About Me</h2>
+            <div class="row">
+                <div class="col-md-8 mx-auto text-center">
+                    <p>"I am a dedicated software engineer with X years of experience building scalable and robust web applications. My expertise lies in key areas front-end, back-end, database design and I am passionate about creating efficient and user-friendly solutions. I thrive in collaborative environments and am always eager to learn new technologies."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="bg-light py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">My Skills & Tech Stack</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h3 class="text-center">Frontend</h3>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item">HTML5</li>
+                        <li class="list-group-item">CSS3 </li>
+                        <li class="list-group-item">JavaScript</li>
+                      <!--- <li class="list-group-item">React.js / Angular / Vue.js (if applicable)</li> -->
+                        <li class="list-group-item">Bootstrap</li>
+                        <li class="list-group-item">Responsive Design</li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h3 class="text-center">Backend & Databases</h3>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item">PHP </li>
+                        <li class="list-group-item">Python / </li>
+                        <li class="list-group-item">RESTful APIs</li>
+                        <li class="list-group-item">SQL (PostgreSQL, MySQL, SQL Server)</li>
+                        <li class="list-group-item">Ruby on Rails</li>
+                        <li class="list-group-item">Version Control (Git, GitHub/GitLab)</li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h3 class="text-center">Other Specializations</h3>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item w-auto mx-2">Graphic Design</li>
+                        <li class="list-group-item w-auto mx-2">Project Writing</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">My Projects</h2>
+            <div class="row">
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Project 1 Image">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Project Title 1</h5>
+                            <p class="card-text">A brief description of the project. Mention its purpose, key features, and what problem it solves. Keep it concise and impactful.</p>
+                            <div class="mt-auto">
+                                <span class="badge bg-primary me-1">HTML</span>
+                                <span class="badge bg-primary me-1">CSS</span>
+                                <span class="badge bg-primary me-1">JavaScript</span>
+                                <span class="badge bg-info">Bootstrap</span>
+                                </div>
+                            <div class="mt-3">
+                                <a href="#" class="btn btn-outline-primary btn-sm me-2" target="_blank">View Live</a>
+                                <a href="#" class="btn btn-outline-secondary btn-sm" target="_blank">GitHub Repo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Project 2 Image">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Project Title 2</h5>
+                            <p class="card-text">Description of Project 2. Focus on the technologies used and your contribution.</p>
+                            <div class="mt-auto">
+                                <span class="badge bg-primary me-1">React</span>
+                                <span class="badge bg-primary me-1">Node.js</span>
+                                <span class="badge bg-primary me-1">MongoDB</span>
+                            </div>
+                            <div class="mt-3">
+                                <a href="#" class="btn btn-outline-primary btn-sm me-2" target="_blank">View Live</a>
+                                <a href="#" class="btn btn-outline-secondary btn-sm" target="_blank">GitHub Repo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Project 3 Image">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Project Title 3</h5>
+                            <p class="card-text">Description of Project 3.</p>
+                            <div class="mt-auto">
+                                <span class="badge bg-primary me-1">Python</span>
+                                <span class="badge bg-primary me-1">Django</span>
+                                <span class="badge bg-primary me-1">PostgreSQL</span>
+                            </div>
+                            <div class="mt-3">
+                                <a href="#" class="btn btn-outline-primary btn-sm me-2" target="_blank">View Live</a>
+                                <a href="#" class="btn btn-outline-secondary btn-sm" target="_blank">GitHub Repo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-light py-5">
+        <!--<div class="container">
+            <h2 class="text-center mb-4">Get In Touch</h2>
+            <div class="row">
+                <div class="col-md-8 mx-auto">
+                    <p class="text-center mb-4">I'm always open to new opportunities and collaborations. Feel free to reach out!</p>
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control" id="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary d-block w-100">Send Message</button>
+                    </form>
+                    <div id="formStatus" class="mt-3 text-center"></div>
+                </div>
+            </div> -->
+            <div class="text-center mt-5">
+                <h4>Find me on:</h4>
+                <a href="https://linkedin.com/in/yourprofile" target="_blank" class="text-dark mx-2"><i class="fab fa-linkedin fa-2x"></i></a>
+                <a href="https://github.com/yourusername" target="_blank" class="text-dark mx-2"><i class="fab fa-github fa-2x"></i></a>
+                <a href="mailto:your.email@example.com" class="text-dark mx-2"><i class="fas fa-envelope fa-2x"></i></a>
+                </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <div class="container">
+            <p>&copy; 2025 Your Name. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+    // Smooth scrolling for navigation links
+    document.querySelectorAll('a.nav-link').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+
+            // Close the navbar on mobile after clicking a link
+            const navbarToggler = document.querySelector('.navbar-toggler');
+            const navbarCollapse = document.querySelector('.navbar-collapse');
+            if (navbarToggler && navbarCollapse.classList.contains('show')) {
+                navbarToggler.click(); // Simulate a click to close the navbar
+            }
+        });
+    });
+
+    // Form submission handling (for contact form)
+    const contactForm = document.getElementById('contactForm');
+    const formStatus = document.getElementById('formStatus');
+
+    if (contactForm) {
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault(); // Prevent default form submission
+
+            // In a real application, you would send this data to a backend server
+            // or a service like Formspree, Netlify Forms, EmailJS, etc.
+
+            // Simulate form submission
+            formStatus.innerHTML = '<div class="alert alert-info" role="alert">Sending message...</div>';
+
+            setTimeout(() => {
+                const name = document.getElementById('name').value;
+                const email = document.getElementById('email').value;
+                const message = document.getElementById('message').value;
+
+                if (name && email && message) {
+                    formStatus.innerHTML = '<div class="alert alert-success" role="alert">Message sent successfully! I will get back to you soon.</div>';
+                    contactForm.reset(); // Clear the form
+                } else {
+                    formStatus.innerHTML = '<div class="alert alert-danger" role="alert">Please fill in all fields.</div>';
+                }
+            }, 1500); // Simulate network delay
+        });
+    }
+
+    // Optional: Add an active class to navbar links on scroll
+    const sections = document.querySelectorAll('section');
+    const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+
+    window.addEventListener('scroll', () => {
+        let current = '';
+
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop;
+            const sectionHeight = section.clientHeight;
+            if (pageYOffset >= sectionTop - 60) { // Adjust -60 for navbar height
+                current = section.getAttribute('id');
+            }
+        });
+
+        navLinks.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href').includes(current)) {
+                link.classList.add('active');
+            }
+        });
+    });
+});
+    </script>
+</body>
+</html>
